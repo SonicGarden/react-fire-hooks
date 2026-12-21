@@ -19,7 +19,7 @@
   "scripts": {
     "build": "rm -rf dist && npm run build:esm && npm run build:cjs",
     "build:esm": "tsc",
-    "build:cjs": "tsc --project tsconfig.cjs.json",
+    "build:cjs": "tsc --project tsconfig.cjs.json && echo '{\"type\":\"commonjs\"}' > dist/cjs/package.json",
     "emulators:exec:test": "firebase emulators:exec 'pnpm test'",
     "emulators:start": "firebase emulators:start",
     "lint": "eslint --ext .js,.ts ./src",
