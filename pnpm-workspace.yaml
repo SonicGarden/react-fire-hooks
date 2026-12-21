@@ -1,0 +1,6 @@
+update:
+  ignoreDeps:
+    - eslint
+allowBuilds:
+  '@firebase/util': false
+  protobufjs: false
